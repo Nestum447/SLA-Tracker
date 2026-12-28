@@ -1,0 +1,7 @@
+Ticket_ID,Proceso,Etapa,Responsable,Horas_Objetivo,Horas_Reales
+REQ-1003,Importación Insumos,1. Recepción Documental,Ana Gómez,4.0,3.0
+REQ-1003,Importación Insumos,2. Revisión Aduanal,Carlos Ruiz,12.0,18.0
+REQ-1003,Importación Insumos,3. Aprobación Financiera,Luis Méndez,6.0,5.5
+REQ-1003,Importación Insumos,4. Despacho a Bodega,Marta Díaz,8.0,6.5
+REQ-1004,Reabastecimiento Planta,1. Recepción Documental,Ana Gómez,3.0,2.5
+REQ-1004,Reabastecimiento Planta,2. Revisión Aduanal,Carlos Ruiz,10.0,14.5
